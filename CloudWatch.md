@@ -126,6 +126,23 @@ Dashboard
 - Custom
 - Automated
 
+### Labs
+
+First Labs
+
+- Alarms - Metric Alarms only 10 minutes
+  - https://catalog.workshops.aws/observability/en-US/alarms/mericalarm
+- Alarms - Anomaly Detection 10 minutes
+  - https://catalog.workshops.aws/observability/en-US/anomalydetection
+
+Then complete the Dashboard Labs 30 minutes
+  - https://catalog.workshops.aws/observability/en-US/dashboards
+
+> NOTE: When you need to run CLI commands you can use AWS CloudShell instead of the suggested Cloud9 IDE 
+
+Proceed into the Custom Widgets Lab 20 minutes
+ - https://catalog.workshops.aws/observability/en-US/dashboards/custom-widgets
+
 ## Questions
 
 - **Please point to AWS Blueprints example or Architectural samples that can get you started faster for each of the products you are describing.**
