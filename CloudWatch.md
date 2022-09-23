@@ -55,9 +55,77 @@ Why
 - Operational visibility and insight
 - Actionable insight into actions
 
+Open Source
+
+> Solid contributors
+
+- Amazon Managed Service for Prometheus
+- Amazon OpenSearch Engine
+- Grafana
+
+## Cloud Watch
+
+> Monitoring service for AWS cloud resources, applications you run on AWS and onPrem.
+
+Benefits
+
+- Observability applciations and infrastructure
+- Collect metrics
+- Improve performance and utilization
+- Visibility
+- Actionable insight
+
+How it works
+
+> CloudWatch Integration
+
+1. Collect
+2. Monitor
+3. Act
+4. Analyze
+
+### Collect
+
+> Amazon Cloud Watch Logs service: collect and sotre logs from resources, applications and services in near real-time.
+
+- Amazon EC2 instances
+- Om-rpmise servers
+- VPC Flow Logs
+- AWS cloudTrail
+- AWS Lambda
+- Other AWS Services
+
+Metrics
+
+- Common
+- Custom
+
+### Monitor
+
+- Dashboards
+  - Amazon CloudWatch Dashboards enable you to create re-usbable graphs and visualize your cloud resources and applications in a unified view.
+- High Resolution Alarms
+  - Set a threshold
+- Logs and Metrics Correletion
+
+### Act
+
+- Auto Scaling
+  - Automate capacity and resource planning
+- Automation
+  - Send message to Slack
+  - Disaster Recovery
+- Custom Operations on Metrics
+  - Perform calculations across multiple metrics
+- Dashboard
+  - Widgets
+  - Custom
+  - Automated
+
 ## Questions
 
-- **Q Please point to AWS Blueprints example or Architectural samples that can get you started faster for each of the products you are describing.**
+- **Please point to AWS Blueprints example or Architectural samples that can get you started faster for each of the products you are describing.**
 > You can use this landing page for Quickstarts, and filter by "Management & Governance" on the left side of the screen for our Logs and Monitoring QuickStarts.
 > https://aws.amazon.com/quickstart/?solutions-all.sort-by=item.additionalFields.sortDate&solutions-all.sort-order=desc&awsf.filter-content-type=*all&awsf.filter-tech-category=tech-category%23mgmt-govern&awsf.filter-industry=*all
 > You can also use this Reference Architecture landing page as well to filter via domain or search for a specific service.
+> https://aws.amazon.com/architecture/?cards-all.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc&awsf.content-type=*all&awsf.methodology=*all&awsf.tech-category=*all&awsf.industries=*all&cards-all.q=CloudWatch%2B&cards-all.q_operator=AND
