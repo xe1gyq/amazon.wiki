@@ -1,0 +1,63 @@
+# Cloud Watch
+
+## Agenda
+
+1. [AWS Obersvability Options](AWSObersvabilityOptions)
+2. [CloudWatch Dashboards]()
+3. [CloudWatch Metric Alarms and Anomaly Detection Labs]()
+4. Break
+5. [CloudWatch Compsite Alarms]()
+6. CloudWatch Logs Insights
+7. CloudWatch contributor Insights
+8. CloudWatch Managed Service for Mrometheus
+9. Amazon Managed Service for Prometheus
+10. Wrap-Up
+
+## AWS Obersvability Options
+
+> Everything fails, all the time
+
+- Grow new revenue streams
+- Improve operational and financial efficiency
+- Lower business risk
+
+Monitoring
+
+- Behaving as expected?
+- Its usage?
+- Its business impact?
+
+Observability
+
+> Detect, Investigate, Remediate
+
+Components
+
+- Logs
+- Metrics
+- Traces
+
+Full-Stack Observability at AWS
+
+- CloudWatch Metrics
+- CloudWatch Logs
+- AWS X-Ray
+- Cloud
+- EventBridge
+
+Why
+
+> AWS Customer Footprint: 6 Quadrillion Metric Observations, 3.5 Exabytes of logs per month, 32 trillion events ingested monthly
+
+- Applications & Infrastructure
+- Collect Metrics in AWS and on-premises
+- Performance and resource optmizations
+- Operational visibility and insight
+- Actionable insight into actions
+
+## Questions
+
+- **Q Please point to AWS Blueprints example or Architectural samples that can get you started faster for each of the products you are describing.**
+> You can use this landing page for Quickstarts, and filter by "Management & Governance" on the left side of the screen for our Logs and Monitoring QuickStarts.
+> https://aws.amazon.com/quickstart/?solutions-all.sort-by=item.additionalFields.sortDate&solutions-all.sort-order=desc&awsf.filter-content-type=*all&awsf.filter-tech-category=tech-category%23mgmt-govern&awsf.filter-industry=*all
+> You can also use this Reference Architecture landing page as well to filter via domain or search for a specific service.
