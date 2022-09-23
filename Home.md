@@ -1,3 +1,3 @@
 Welcome to the Amazon wiki!
 
-- [Cloud Watch](Cloud Watch)
+- [Cloud Watch](CloudWatch)
