@@ -160,3 +160,14 @@ For the question about the bitmap graph custom widget: The stack it deploys is a
 > https://aws.amazon.com/quickstart/?solutions-all.sort-by=item.additionalFields.sortDate&solutions-all.sort-order=desc&awsf.filter-content-type=*all&awsf.filter-tech-category=tech-category%23mgmt-govern&awsf.filter-industry=*all
 > You can also use this Reference Architecture landing page as well to filter via domain or search for a specific service.
 > https://aws.amazon.com/architecture/?cards-all.sort-by=item.additionalFields.sortDate&cards-all.sort-order=desc&awsf.content-type=*all&awsf.methodology=*all&awsf.tech-category=*all&awsf.industries=*all&cards-all.q=CloudWatch%2B&cards-all.q_operator=AND
+
+Open Questions
+
+1. Collating two separate log lines into a single metric. Example: Lambda invocation for an endpoint and the Lambda execution metrics.
+2. Pass variable into a query on the dashboard to filter a specific set of data.
+3. Run a query on a schedule and based on the results generate an alarm
+
+For #3 for the steps here and then create an alarm: https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CreateMetricFilterProcedure.html 
+For #2: It seems to be possible via custom widgets, but I have not tested it myself as yet. https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/add_custom_widget_samples.html
+
+For the question about the bitmap graph custom widget: The stack it deploys is a python based lambda that the widget uses to do server side rendering of CloudWatch graphs instead of client side that can speed up displaying complex or large numbers of graphs. All of the example custom widget can be found in this aws-sample repo with some descriptions: https://github.com/aws-samples/cloudwatch-custom-widgets-samples
