@@ -142,6 +142,11 @@ Then complete the Dashboard Labs 30 minutes
 
 Proceed into the Custom Widgets Lab 20 minutes
  - https://catalog.workshops.aws/observability/en-US/dashboards/custom-widgets
+ - https://aws.amazon.com/blogs/mt/introducing-amazon-cloudwatch-dashboards-custom-widgets/
+
+## CloudWatch Composite Alarms
+
+- https://catalog.workshops.aws/observability/en-US/alarms/compositealarm
 
 ## Questions
 
