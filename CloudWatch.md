@@ -117,10 +117,14 @@ Metrics
   - Disaster Recovery
 - Custom Operations on Metrics
   - Perform calculations across multiple metrics
-- Dashboard
-  - Widgets
-  - Custom
-  - Automated
+
+### Analyze
+
+Dashboard
+
+- Widgets
+- Custom
+- Automated
 
 ## Questions
 
