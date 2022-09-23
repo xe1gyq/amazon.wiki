@@ -147,6 +147,11 @@ Proceed into the Custom Widgets Lab 20 minutes
 ## CloudWatch Composite Alarms
 
 - https://catalog.workshops.aws/observability/en-US/alarms/compositealarm
+- https://catalog.us-east-1.prod.workshops.aws/workshops/31676d37-bbe9-4992-9cd1-ceae13c5116c/en-US/contributorinsights
+- https://catalog.us-east-1.prod.workshops.aws/workshops/31676d37-bbe9-4992-9cd1-ceae13c5116c/en-US/installation/using-ee/setup-cloud9
+
+For the question about the bitmap graph custom widget: The stack it deploys is a python based lambda that the widget uses to do server side rendering of CloudWatch graphs instead of client side that can speed up displaying complex or large numbers of graphs. All of the example custom widget can be found in this aws-sample repo with some descriptions: https://github.com/aws-samples/cloudwatch-custom-widgets-samples
+
 
 ## Questions
 
